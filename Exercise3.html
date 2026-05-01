@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .title{
+            display: flex;
+            justify-content: center;
+            text-align: center;
+        }
+        .question{
+            border: 1px solid black;
+            padding: 2px;
+            margin-top: 5px;
+            width: 100px;
+        }
+        .btndesign{
+            padding: 5px;
+            border: 1px solid red;
+            background-color:yellow;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="title">Quiz</h1>
+    <p>1.  Which animal is known as the "Ship of the Desert"?       <button onclick="answer()" class="btndesign">Click To See Answer</button></p>
+    <div id="quizoption1" class="question">A. Elephant</div>
+    <div id="quizoption2" class="question">B. Camel</div>
+    <div id="quizoption3" class="question">C. Giraffe</div>
+    <div id="quizoption4" class="question">D. Horse</div>
+    <script>
+        let final=document.getElementById("quizoption2")
+        function answer(){
+            final.style.backgroundColor="#90EE90";
+        }
+    </script>
+     <p>2. Which is the tallest animal on Earth?      <button onclick="answer2()" class="btndesign">Click To See Answer</button></p>
+    <div id="quizoption12" class="question">A. Giraffe</div>
+    <div id="quizoption22" class="question">B. Ostrich</div>
+    <div id="quizoption32" class="question">C. Giraffe</div>
+    <div id="quizoption42" class="question">D. Kangaroo</div>
+    <script>
+        let finals=document.getElementById("quizoption32")
+        function answer2(){
+            finals.style.backgroundColor="#90EE90";
+        }
+    </script>
+     <p>3. Which bird is known for its ability to mimic sounds?     <button onclick="answer3()" class="btndesign">Click To See Answer</button></p>
+    <div id="quizoption13" class="question">A. Sparrow</div>
+    <div id="quizoption23" class="question">D. Eagle</div>
+    <div id="quizoption33" class="question">C. Crow</div>
+    <div id="quizoption43" class="question">D. Parrot</div>
+    <script>
+        let final3=document.getElementById("quizoption43")
+        function answer3(){
+            final3.style.backgroundColor="#90EE90";
+        }
+    </script>
+    
+</body>
+</html>
