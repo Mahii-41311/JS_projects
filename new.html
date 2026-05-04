@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="pencil">
+        <p class="pen">This is para</p>
+        <p class="pen">gee</p>
+        <p class="pen">west</p>
+        <p class="pen">paras</p>
+        <p class="pen">This is para</p>
+        <p class="pen">This is para</p>
+        <p class="pen">This is para</p>
+        <p class="pen">This is para</p>
+        <p class="pen">This is para</p>
+        <p class="pen">This is para</p>
+        <p class="pen">This is para</p>
+        <p class="pen">This is para</p>
+
+    </div>
+    <h1 class="he">Headding</h1>
+    <h1 class="head">HeaddingStep</h1>
+    <h1 class="he">Headding</h1>
+    <h1 class="he">Headding</h1>
+
+    <script>
+        let know=document.createElement('h1')
+        know.innerHTML="Hello World"
+        document.body.appendChild(know)
+        console.log(know);
+        let main=document.querySelector("h1")
+        console.log(main);
+        let all=document.querySelectorAll("h1")
+        console.log(all);
+        let inst=document.querySelector(".pen")
+        console.log(inst.parentNode);
+        let child=document.querySelector(".pencil")
+        console.log(child.childNodes);
+        
+    </script>
+</body>
+</html>

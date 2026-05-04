@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="selectors">
+        <h1 id="head">This is heading</h1>
+        <p class="para">This is a para</p>
+        <p class="para">This is a paragraph</p>
+        <p class="para">This is a movie</p>
+        <p class="para">This is a pen</p>
+    </div>
+    <script>
+        // only one pirnt
+  let query=document.querySelector(".para")
+    console.log("***",query)
+    // all the value are print
+    let head=document.querySelectorAll(".para")
+    console.log("&&",all)
+//To print an  tag also by using the query also
+    let val=document.querySelectorAll("h1")
+    console.log("val",val);
+//text content
+let paraa=document.getElementById("head")
+console.log(paraa.textContent)
+    console.log("^^^^",paraa.innerHTML);
+
+//innerhtml
+    let selectors = document.getElementById("selectors");
+        selectors.innerHTML = "<p>This is laptop</p>";
+        console.log(selectors);
+    </script>
+  
+</body>
+</html>
