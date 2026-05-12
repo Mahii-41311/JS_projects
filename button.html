@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button class="btn" type="button" onclick="console.log(type);">Submit</button>
+    <button class="btn" onclick="console.log(event);">Click</button>
+    <button class="btn" onclick="console.log(event.target);">target</button>
+    <button class="btn"  onclick="console.log(this);">This</button>
+    <!-- <button class="btn" id="bttn"  onclick="console.log(this.id);">Id</button> -->
+    <button class="btn" id="bttn"  onclick="click()">Id</button>
+
+
+    <script>
+       
+let shall=document.getElementById("bttn")
+       let iframe =document.createElement("iframe")
+shall.onclick=function(){
+    iframe.src="https://www.youtube.com/embed/cZDJ5pUC3k8?si=thtiF8hV9nGZ2RUe"
+    iframe.width="560"
+    iframe.height="315"
+    document.body.appendChild(iframe)
+}
+// let img=document.createElement("img")
+// shall.onclick=function(){
+//     console.log("now clicked");
+//     img.src="./hii.jpg"
+//     document.body.appendChild(img)
+// }        
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .head{
+background-color: blue;
+color: white;
+    }
+    .red{
+background-color: pink; 
+color: orangered; 
+  }
+</style>
+<body>  
+ <h1 class="head">Maha</h1>
+    <button id="bttn">Click Me</button>
+    <script>
+let click=document.getElementById("bttn")
+click.addEventListener("click",function(){
+let change=document.getElementsByClassName("head")[0]
+change.classList.add("red")
+})
+    </script>
+</body>
+</html>

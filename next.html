@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h5 id="name" class="all">I am Maha</h5>
+    <button onclick="console.log('imagefound')">Inline Click</button>
+    <button  onclick="clickhere()">Click Me!!</button>
+    <script>
+        let way = document.getElementById("name")
+way.classList.toggle("new")
+// way.classList.toggle("new")
+console.log(way);
+        function clickhere(){
+            console.log("image not found");
+        }
+    </script>
+</body>
+</html>

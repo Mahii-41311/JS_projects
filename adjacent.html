@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="lisst">
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+        
+    </ul>
+<input type="text" id="box" placeholder="Mobileno" style="background-color: blue;width: 200px;"/>
+<btn id="subb">Submit</btn>
+
+    <p class="pp">This is an para</p>
+    <script>
+    
+        
+
+let doc = document.getElementById("lisst")
+doc.insertAdjacentHTML("beforeend","<li>Service</li>")
+doc.insertAdjacentHTML("afterbegin","<li>New</li>")
+let pop=document.querySelector(".pp")
+pop.insertAdjacentHTML("beforeend","<p>This is new para</p>")
+doc.removeChild(doc.lastElementChild)
+        let newss = document.getElementById("box")
+        console.log(newss.hasAttribute("id"));
+        let another=document.getElementById("subb")
+        console.log(another.hasAttribute("ids"));
+        let getts=document.getElementById("box")
+      
+      
+        console.log(getts.getAttribute("placeholder"));
+        console.log(getts.removeAttribute("placeholder"));
+        console.log(getts.style.backgroundColor);
+        console.log(getts.style.width);
+
+        
+        
+
+    </script>
+</body>
+</html>

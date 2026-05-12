@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <select name="green" id="selecting">
+<option>Orange</option>
+<option>Violet</option>
+<option>Red</option>
+<option>Pink</option>
+<option>Grey</option>
+    </select>
+    <button onclick="fun()">Click For Toggle</button>
+    <script>
+        let btn=document.getElementById("btn")
+        // new11.addEventListener("click",function(){
+        //     let vall=document.getElementById("selecting")
+        //     vall.classList.toggle("black")
+        // })
+
+        function  fun(){
+        let selecting=document.getElementById("selecting")
+          selecting.remove(selecting.selectedIndex)  
+        }
+
+
+    </script>
+</body>
+</html>

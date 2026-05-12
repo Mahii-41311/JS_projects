@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .labbs{
+background-color: blueviolet;
+    }
+</style>
+<body>
+    
+  <fieldset>
+<h1 class="log" id="headd">Login Form</h1>
+
+    <label style="color: red;">User Name</label><br>
+    <input type="text" id="in" class="change" placeholder="UserName" style="background-color: antiquewhite;"><br>
+     <label style="color: red;" class="lab">Password</label><br>
+    <input type="text" class="int" placeholder="password" style="background-color: antiquewhite"> <br><br>
+    <button class="labbs">Submit</button>
+  </fieldset>  
+    <script>
+        let coloer=document.getElementById("in")
+        console.log(coloer.style.backgroundColor);
+        let colar=document.getElementsByClassName("lab")[0]
+        colar.style.cssText="font-size:70px;background-color:yellow"
+
+        let com=document.getElementsByClassName("labbs")[0]
+       console.log(window.getComputedStyle(com).backgroundColor );
+
+       let neww=document.getElementById("in")
+    //    neww.className="west"
+    neww.className+="side"
+    console.log(neww);
+let adding=document.getElementById("headd")
+adding.classList.add("new")
+    // adding.classList.remove("new")
+    // adding.classList.replace("new","final")
+   console.log(adding.classList.contains("log"));
+    
+        console.log("add",adding);
+
+
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <button id="sub">Click Me</button>
+<p id="ball"></p>
+<script>
+    // let news=document.getElementById("sub")
+    // news.addEventListener("click",function(){
+    //     let data=Math.random()
+    //     console.log(data);
+        
+    //     let ball=document.createElement("p")
+    //     ball.textContent="Die Value: "+ data
+        
+    //     document.body.appendChild(ball)
+    // })
+
+
+let news = document.getElementById("sub");
+let ball = document.getElementById("ball"); 
+
+news.addEventListener("click", function() {
+    let data = Math.floor(Math.random()*6)+1;
+    console.log(data);
+
+    ball.textContent = "Die Value: " + data;
+});
+
+
+</script>
+</body>
+</html>

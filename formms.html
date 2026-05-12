@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+ <fieldset>
+    <legend>Info</legend>
+    <label>First Name</label>
+    <input type="text" placeholder="Enter First Name" class="first" /><br><br>
+        <label>Last Name</label>
+    <input type="text" placeholder="Enter Last Name" class="last"/><br><br>
+    <button id="bttn">Submit</button>
+    </fieldset>
+    <script>
+    let one=document.getElementById("bttn")
+    one.addEventListener("click",function(){
+let two=document.getElementsByClassName("first")[0]
+console.log(two.value);
+let three=document.getElementsByClassName("last")[0]
+console.log(three.value);
+    })
+    </script>
+</body>
+</html>

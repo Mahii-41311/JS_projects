@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <Style>
+.head{
+    text-align: center;
+    color: blue;
+}
+.btn{
+    padding: 3px;
+    color: blueviolet;
+    border: 1px solid pink;
+}
+.divider1{
+    border:1px solid brown;
+    width: 250px;
+    height: 250px;
+    background-color:#F54927 ;
+}
+.divider2{
+      border:1px solid brown;
+    width: 250px;
+    height: 250px;
+    background-color:#F5DA27 ;
+}
+.divider3{
+      border:1px solid brown;
+    width: 250px;
+    height: 250px;
+    background-color:#A9F527 ;
+}
+.divider4{
+      border:1px solid brown;
+    width: 250px;
+    height: 250px;
+    background-color:#27F5EE ;
+}
+.parents{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+     gap: 20px;
+       flex-wrap: wrap;
+       margin-top: 20px;
+}
+.box1{
+    background-color:red ;
+}
+   </Style>
+</head>
+<body>
+    <h1 class="head">Color Palette</h1>
+    <button class="btn" onclick="Changecolor()">Click Me To See More Color</button>
+    <div class="parents">
+        <div>
+<div class="divider1" onclick="copytextImage('divider1')"> </div>
+<h4 class="head1">#F54927<i class="fa-regular fa-copy news" onclick="copytext('head1')"></i></h4>
+        </div>
+
+<div>
+ <div class="divider2" onclick="copytextImage('divider2')"></div>
+<h4 class="head2">#F5DA27<i class="fa-regular fa-copy news" onclick="copytext('head2')"></i></h4>
+</div>
+
+    <div>
+ <div class="divider3" onclick="copytextImage('divider3')"></div>   
+<h4 class="head3">#A9F527<i class="fa-regular fa-copy news" onclick="copytext('head3')"></i></h4>
+
+</div>
+   <div>
+  <div class="divider4" onclick="copytextImage('divider4')"></div>
+  <h4 class="head4">
+    #27F5EE <i class="fa-regular fa-copy news" onclick="copytext('head4')"></i></span>
+  </h4>
+</div>
+
+<script>
+function copytext(className) {
+    let test = document.getElementsByClassName(className)[0];
+    navigator.clipboard.writeText(test.textContent); 
+    console.log(test.textContent);
+
+    let iconchange = test.querySelector(".news"); 
+
+  
+    iconchange.classList.remove("fa-regular", "fa-copy");
+    iconchange.classList.add("fa-solid", "fa-check", "fa-beat-fade");
+
+   
+    setTimeout(() => {
+        iconchange.classList.remove("fa-solid", "fa-check", "fa-beat-fade");
+        iconchange.classList.add("fa-regular", "fa-copy");
+    }, 2000);
+
+  
+}
+function Changecolor() {
+    let data = "abcdef0123456789";
+    let boxes = document.querySelectorAll(".divider1, .divider2, .divider3, .divider4");
+    boxes.forEach(box => {
+        let color = "#";
+        for (let i = 0; i < 6; i++) {
+            color += data[Math.floor(Math.random() * 16)];
+        }
+        box.style.backgroundColor = color;
+        let hexText = box.nextElementSibling;
+        hexText.innerHTML = `${color} <i class="fa-regular fa-copy news" onclick="copytext('${hexText.className}')"></i>`;
+    });
+}
+ 
+
+
+function copytextImage(className){
+    let name=document.getElementsByClassName(className)[0];    
+    navigator.clipboard.writeText(name);
+    console.log(name.nextElementSibling.textContent); 
+}
+   
+  </script>
+</body>
+</html>
+
+
+
